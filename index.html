@@ -139,6 +139,23 @@
             <input id="guests" name="guests" type="number" min="1" required>
           </div>
 
+          <div>
+            <label for="type">Event type</label>
+            <select id="type" name="type">
+              <option>Wedding</option>
+              <option>Birthday or family party</option>
+              <option>Office or corporate</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="notes">Anything else we should know?</label>
+            <textarea id="notes" name="notes" placeholder="Dietary needs, venue, favorite proteins"></textarea>
+          </div>
+
+          <button type="submit">Send quote request</button>
+          <p id="form-msg" role="status"></p>
         </form>
       </section>
 
