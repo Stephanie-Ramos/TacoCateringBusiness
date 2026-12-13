@@ -16,3 +16,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.05; m
 h1 { font-size: clamp(3rem, 9vw, 6.5rem); }
 h2 { font-size: clamp(2rem, 5vw, 3.25rem); color: var(--agave); }
 h3 { font-size: 1.5rem; }
+
+header, main > section, footer {
+  padding-inline: max(1.25rem, calc((100% - 1100px) / 2));
+}
+main > section { padding-block: clamp(3rem, 7vw, 5.5rem); }
