@@ -102,6 +102,44 @@ nav a:hover {
     text-underline-offset: 4px; 
 }
 
+.hero { 
+    background: var(--marigold); 
+    padding-block: clamp(2.5rem, 7vw, 5rem) clamp(3rem, 8vw, 6rem); 
+}
+.hero h1 { 
+    color: var(--agave); 
+    max-width: 11ch; 
+}
+.hero p { 
+    font-size: 1.25rem; 
+    margin-top: 1.5rem; 
+    max-width: 40ch; 
+}
+.btn { 
+    display: inline-block; 
+    font: 700 1.0625rem var(--body); 
+    padding: .9rem 1.6rem; 
+    margin: 1.5rem .75rem 0 0; 
+    border-radius: 999px; 
+    border: 3px solid var(--agave); 
+    background: var(--pink); 
+    color: #fff; 
+    text-decoration: none; 
+    cursor: pointer; 
+    transition: transform .15s ease; 
+}
+.btn:hover { 
+    transform: translateY(-2px); 
+}
+.btn.alt { 
+    background: transparent; 
+    color: var(--agave); 
+}
+
+
+
+
+
 /* Media Query: Papel Picado Banner */
 @media (min-width: 700px)  { .flags i:nth-child(n+11) { display: block; } .flags i:nth-child(n+16) { display: none; } }
 @media (min-width: 1000px) { .flags i:nth-child(n+16) { display: block; } }
