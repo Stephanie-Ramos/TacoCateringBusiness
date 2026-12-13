@@ -163,6 +163,35 @@ nav a:hover {
     opacity: .85; 
 }
 
+#packages { 
+    background: var(--agave); 
+    color: var(--paper); 
+}
+#packages h2 { 
+    color: var(--marigold); 
+}
+.pkg { 
+    background: var(--paper); 
+    color: var(--ink); 
+    border-radius: 28px 28px 8px 28px; 
+    padding: 1.75rem; 
+}
+.pkg:nth-child(2) { 
+    background: var(--marigold); 
+}
+.pkg h3 { 
+    color: var(--agave); 
+}
+.pkg .price { 
+    font-family: var(--display); 
+    font-size: 2.25rem; 
+    color: var(--pink); 
+    margin: .5rem 0 .25rem; 
+}
+.pkg:nth-child(2) .price { 
+    color: var(--chile); 
+}
+
 
 
 /* Media Query: Papel Picado Banner */
