@@ -1,0 +1,18 @@
+:root {
+  --agave: #0f4c4a;
+  --pink: #e6338a;
+  --marigold: #f7b500;
+  --lime: #7cc242;
+  --chile: #e2431f;
+  --paper: #fffdf6;
+  --ink: #1d2b2a;
+  --display: "Bagel Fat One", "Arial Rounded MT Bold", Impact, sans-serif;
+  --body: "DM Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 400 1.0625rem/1.6 var(--body); color: var(--ink); background: var(--paper); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.05; margin: 0; }
+h1 { font-size: clamp(3rem, 9vw, 6.5rem); }
+h2 { font-size: clamp(2rem, 5vw, 3.25rem); color: var(--agave); }
+h3 { font-size: 1.5rem; }
