@@ -21,3 +21,19 @@ header, main > section, footer {
   padding-inline: max(1.25rem, calc((100% - 1100px) / 2));
 }
 main > section { padding-block: clamp(3rem, 7vw, 5.5rem); }
+
+.banner { background: var(--marigold); padding-top: 14px; }
+.flags { display: flex; justify-content: space-between; padding-inline: 1rem; overflow: hidden; }
+.flags i {
+  width: clamp(34px, 7vw, 64px);
+  height: clamp(44px, 9vw, 82px);
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 87.5% 100%, 75% 78%, 62.5% 100%, 50% 78%, 37.5% 100%, 25% 78%, 12.5% 100%, 0 78%);
+}
+.flags i:nth-child(5n+1) { background: var(--pink); }
+.flags i:nth-child(5n+2) { background: var(--agave); }
+.flags i:nth-child(5n+3) { background: var(--lime); }
+.flags i:nth-child(5n+4) { background: var(--chile); }
+.flags i:nth-child(5n+5) { background: var(--paper); }
+.flags i:nth-child(n+11) { display: none; }
+@media (min-width: 700px)  { .flags i:nth-child(n+11) { display: block; } .flags i:nth-child(n+16) { display: none; } }
+@media (min-width: 1000px) { .flags i:nth-child(n+16) { display: block; } }
