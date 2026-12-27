@@ -13,14 +13,6 @@
     <link rel="stylesheet" href="styles.css">
   </head>
 
-  <script>
-    document.getElementById("quote-form").addEventListener("submit", function (e) {
-      e.preventDefault();
-      document.getElementById("form-msg").textContent = "Thanks! We’ll reply within one business day.";
-      this.reset();
-    });
-  </script>
-
   <body>
 
     <div class="banner" aria-hidden="true">
@@ -137,7 +129,8 @@
         <h2>Get a quote</h2>
         <p>Fill this out and we’ll reply within one business day.</p>
 
-        <form id="quote-form">
+        <form name="quote" method="POST" action="/thanks.html" data-netlify="true">
+          <input type="hidden" name="form-name" value="quote">
           <div>
             <label for="name">Your name</label>
             <input id="name" name="name" required autocomplete="name">
@@ -174,7 +167,6 @@
           </div>
 
           <button type="submit">Send quote request</button>
-          <p id="form-msg" role="status"></p>
         </form>
       </section>
 
