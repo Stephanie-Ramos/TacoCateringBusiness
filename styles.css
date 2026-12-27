@@ -206,8 +206,42 @@ nav a:hover {
     border-radius: 20px; 
 }
 
+.review-grid { 
+    display: grid; 
+    gap: 1.5rem; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    margin-top: 2.5rem; 
+}
+.review-grid figure { 
+    margin: 0; 
+    padding: 1.75rem; 
+    background: #fff; 
+    border: 3px solid var(--agave); 
+    border-radius: 20px; 
+}
+.review-grid blockquote { 
+    margin: 0 0 1rem; 
+    font-size: 1.15rem; 
+}
+.review-grid figcaption { 
+    font-weight: 700; 
+    color: var(--pink); 
+}
+
 /* Media Query: Papel Picado Banner */
-@media (min-width: 700px)  { .flags i:nth-child(n+11) { display: block; } .flags i:nth-child(n+16) { display: none; } }
-@media (min-width: 1000px) { .flags i:nth-child(n+16) { display: block; } }
+@media (min-width: 700px)  { 
+    .flags i:nth-child(n+11) { 
+        display: block; 
+    } 
+    .flags i:nth-child(n+16) { 
+        display: none; 
+    } 
+}
+
+@media (min-width: 1000px) { 
+    .flags i:nth-child(n+16) { 
+        display: block; 
+    } 
+}
 
 
