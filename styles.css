@@ -192,7 +192,19 @@ nav a:hover {
     color: var(--chile); 
 }
 
-
+.gallery-grid { 
+    display: grid; 
+    gap: 1rem; 
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+    margin-top: 2.5rem; 
+}
+.gallery-grid img { 
+    width: 100%; 
+    height: auto; 
+    aspect-ratio: 4 / 3; 
+    object-fit: cover; 
+    border-radius: 20px; 
+}
 
 /* Media Query: Papel Picado Banner */
 @media (min-width: 700px)  { .flags i:nth-child(n+11) { display: block; } .flags i:nth-child(n+16) { display: none; } }
